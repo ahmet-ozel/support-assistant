@@ -1,0 +1,13 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+pydantic-settings>=2.7,<3
+firebase-admin>=6.6,<8
+openai>=1.100,<3
+httpx>=0.28,<1
+langgraph>=0.2.70,<1
+mcp>=1.2,<2
+sqlglot>=26,<29
+qdrant-client>=1.12,<2
+pytest>=8,<10
+pytest-asyncio>=0.25,<2
+pytest-asyncio>=0.25,<2
